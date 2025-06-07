@@ -19,6 +19,3 @@ Portabilidad garantizada mediante un archivo JAR ejecutable.
 
 El objetivo es digitalizar el proceso básico de gestión de citas de un consultorio.
 
-2. Proyecto
-Diagrama de flujo 
-
